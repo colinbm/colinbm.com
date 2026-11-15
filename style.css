@@ -95,6 +95,7 @@ a { color: var(--link); text-underline-offset: 0.18em; }
 .icons img:nth-child(4) { transform: rotate(5deg) translateY(-2px); }
 .icons img:nth-child(5) { transform: rotate(-4deg) translateY(1px); }
 .icons img:nth-child(6) { transform: rotate(3deg) translateY(-1px); }
+.icons img:nth-child(7) { transform: rotate(-3deg) translateY(2px); }
 .icons:hover img { transform: none; }
 .icons:hover img + img { margin-left: 6px; }
 .icons img { transition-property: transform, margin-left; }
@@ -297,6 +298,14 @@ h1 {
 
 .app--terranota .pill { background: rgba(45, 33, 18, 0.1); }
 .app--terranota .pill--link { background: var(--accent); color: #fff7ea; }
+
+.app--detent {
+  --card: #141b2e;
+  --card-2: #2c3a58;
+  --accent: #ffb340;
+  --wash: radial-gradient(22rem 16rem at 85% 100%, rgba(255, 179, 64, 0.22), transparent 70%),
+          radial-gradient(14rem 10rem at 5% 10%, rgba(180, 195, 225, 0.12), transparent 70%);
+}
 
 .app--voterempathy {
   --card: #0a3d2c;
