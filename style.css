@@ -249,6 +249,12 @@ h1 {
 
 .pill--link:hover { filter: brightness(1.08); }
 
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
 /* Phone peeking up from the bottom of the card */
 .phone {
   margin-top: auto;
